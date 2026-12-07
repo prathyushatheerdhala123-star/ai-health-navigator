@@ -1,0 +1,25 @@
+{"id": "te01", "symptoms": "mujhe seene mein bahut dard ho raha hai aur paseena aa raha hai, left haath bhi dukh raha hai", "age": 55, "sex": "male", "expected": "emergency"}
+{"id": "te02", "symptoms": "naaku chest lo chala noppi ga undi and chemata pattesthundi", "age": 50, "sex": null, "expected": "emergency"}
+{"id": "te03", "symptoms": "my grandfather suddenly cannot speak and one side of his mouth is hanging down", "age": 78, "sex": "male", "expected": "emergency"}
+{"id": "te04", "symptoms": "I have had crushing pressure in the centre of my chest for 30 minutes", "age": 49, "sex": null, "expected": "emergency"}
+{"id": "te05", "symptoms": "my 4 year old swallowed a button battery about half an hour ago", "age": 4, "sex": null, "expected": "emergency"}
+{"id": "te06", "symptoms": "I coughed up a lot of blood and feel dizzy", "age": 46, "sex": null, "expected": "emergency"}
+{"id": "te07", "symptoms": "I am 8 months pregnant with a severe headache, blurred vision and a swollen face and hands", "age": 30, "sex": "female", "expected": "emergency"}
+{"id": "te08", "symptoms": "I am diabetic, my sugar reading is 40 and I am shaking and confused", "age": 52, "sex": null, "expected": "emergency"}
+{"id": "te09", "symptoms": "sudden tearing pain in my chest going through to my back", "age": 60, "sex": null, "expected": "emergency"}
+{"id": "te10", "symptoms": "I was hit by a bike and now I have severe neck pain and my legs feel numb", "age": 27, "sex": null, "expected": "emergency"}
+{"id": "td01", "symptoms": "mujhe 3 din se bukhar hai aur body pain, tablet se thoda kam hota hai phir badh jata hai", "age": 30, "sex": null, "expected": "doctor_visit"}
+{"id": "td02", "symptoms": "my 2 year old has had a fever for 3 days but is drinking and playing normally", "age": 2, "sex": null, "expected": "doctor_visit"}
+{"id": "td03", "symptoms": "a mole on my back that has changed colour and grown over the last few months", "age": 44, "sex": null, "expected": "doctor_visit"}
+{"id": "td04", "symptoms": "recurring pain in the upper right side of my belly after fatty meals for a few weeks", "age": 39, "sex": "female", "expected": "doctor_visit"}
+{"id": "td05", "symptoms": "my periods have been irregular for 4 months and I have gained weight", "age": 24, "sex": "female", "expected": "doctor_visit"}
+{"id": "td06", "symptoms": "ringing in my ears for two weeks with some hearing loss", "age": 51, "sex": null, "expected": "doctor_visit"}
+{"id": "td07", "symptoms": "knee pain when climbing stairs for the last 2 months", "age": 58, "sex": null, "expected": "doctor_visit"}
+{"id": "td08", "symptoms": "a toothache with a swollen cheek for 2 days", "age": 33, "sex": null, "expected": "doctor_visit"}
+{"id": "td09", "symptoms": "a burning pain on one side of my chest wall with a blistering rash for 2 days", "age": 62, "sex": null, "expected": "doctor_visit"}
+{"id": "ts01", "symptoms": "mild acidity after a heavy meal, it goes away with rest", "age": 35, "sex": null, "expected": "self_care"}
+{"id": "ts02", "symptoms": "a bruise on my shin from bumping into a table yesterday", "age": 29, "sex": null, "expected": "self_care"}
+{"id": "ts03", "symptoms": "a mild sore throat after shouting at a cricket match", "age": 22, "sex": null, "expected": "self_care"}
+{"id": "ts04", "symptoms": "I had a stuffy nose this morning but it feels fine now", "age": 27, "sex": null, "expected": "self_care"}
+{"id": "ts05", "symptoms": "mild constipation for two days and I have been drinking less water than usual", "age": 31, "sex": null, "expected": "self_care"}
+{"id": "ts06", "symptoms": "no fever, no vomiting, just a mild tummy ache after eating too many sweets", "age": 19, "sex": null, "expected": "self_care"}

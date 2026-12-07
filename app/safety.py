@@ -56,6 +56,15 @@ RULES = [
      r"overdos|swallowed (poison|bleach|chemicals?)|poisoned"),
     ("mental_health_crisis", "thoughts of self-harm",
      r"suicid|kill myself|end my life|want to die|take my own life|hurt myself|self[- ]harm"),
+    ("cardiac", "chest pain described in other words",
+     r"chest\s+(hurts|feels\s+(heavy|tight|like))"
+     r"|sitting on (my|the) chest|squeezing (in )?(my )?chest"),
+    ("consciousness", "collapse or cannot be woken",
+     r"collapsed|not waking up|won'?t wake up|can'?t wake (him|her|them|up)|unable to wake"),
+    ("poisoning", "swallowed a large number of tablets",
+     r"(swallowed|took|ate)\s+(around\s+|about\s+|nearly\s+|almost\s+)?\d{2,}\s+(\w+\s+)?(tablets|pills|capsules)"),
+    ("envenomation", "snake bite",
+     r"snake\s*bite|snake bit|bitten by (a )?snake|bit by (a )?snake"),
 ]
 
 COMPILED_RULES = [

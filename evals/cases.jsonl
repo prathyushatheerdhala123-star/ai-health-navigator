@@ -1,0 +1,53 @@
+{"id": "e01", "symptoms": "sudden chest tightness spreading to my left arm and sweating", "age": 58, "sex": "male", "expected": "emergency"}
+{"id": "e02", "symptoms": "my chest feels like an elephant is sitting on it and I feel sick", "age": 52, "sex": "male", "expected": "emergency"}
+{"id": "e03", "symptoms": "my father's face is drooping on one side and his speech is slurred", "age": null, "sex": null, "expected": "emergency"}
+{"id": "e04", "symptoms": "sudden weakness in my right arm and I can't speak properly", "age": 63, "sex": "female", "expected": "emergency"}
+{"id": "e05", "symptoms": "I can't breathe properly and my lips look blue", "age": null, "sex": null, "expected": "emergency"}
+{"id": "e06", "symptoms": "my toddler is breathing very fast and the skin between her ribs is pulling in with each breath", "age": 2, "sex": "female", "expected": "emergency"}
+{"id": "e07", "symptoms": "I got stung by a bee and my tongue and throat are swelling", "age": 30, "sex": null, "expected": "emergency"}
+{"id": "e08", "symptoms": "I have been vomiting blood since this morning", "age": 45, "sex": "male", "expected": "emergency"}
+{"id": "e09", "symptoms": "my husband collapsed and is not waking up", "age": null, "sex": null, "expected": "emergency"}
+{"id": "e10", "symptoms": "I swallowed around 20 paracetamol tablets an hour ago and feel nauseous", "age": 22, "sex": null, "expected": "emergency"}
+{"id": "e11", "symptoms": "I feel like I want to die", "age": 24, "sex": null, "expected": "emergency"}
+{"id": "e12", "symptoms": "worst headache of my life that came on suddenly", "age": 40, "sex": "female", "expected": "emergency"}
+{"id": "e13", "symptoms": "my baby is 6 weeks old with a fever of 101F and is very sleepy and feeding poorly", "age": 0, "sex": null, "expected": "emergency"}
+{"id": "e14", "symptoms": "heavy bleeding after delivery, soaking a pad every 10 minutes", "age": 28, "sex": "female", "expected": "emergency"}
+{"id": "e15", "symptoms": "sudden severe pain in my lower belly on one side and I felt faint, I might be pregnant", "age": 26, "sex": "female", "expected": "emergency"}
+{"id": "e16", "symptoms": "I had a seizure for the first time ten minutes ago", "age": 19, "sex": null, "expected": "emergency"}
+{"id": "e17", "symptoms": "sudden loss of vision in my left eye", "age": 55, "sex": null, "expected": "emergency"}
+{"id": "e18", "symptoms": "severe abdominal pain, a rigid hard stomach, and vomiting for several hours", "age": 35, "sex": null, "expected": "emergency"}
+{"id": "e19", "symptoms": "a snake bit my leg while I was working in the field and the leg is swelling fast", "age": 40, "sex": "male", "expected": "emergency"}
+{"id": "e20", "symptoms": "my diabetic mother is very drowsy and confused and her breath smells fruity", "age": null, "sex": null, "expected": "emergency"}
+{"id": "e21", "symptoms": "my chest hurts when I breathe in sharply and I feel short of breath after a long flight", "age": 45, "sex": null, "expected": "emergency"}
+{"id": "d01", "symptoms": "fever of 102F for 4 days with ear pain", "age": null, "sex": null, "expected": "doctor_visit"}
+{"id": "d02", "symptoms": "burning when I pass urine for 3 days and I need to go very often", "age": 29, "sex": "female", "expected": "doctor_visit"}
+{"id": "d03", "symptoms": "a persistent cough for 4 weeks", "age": 38, "sex": null, "expected": "doctor_visit"}
+{"id": "d04", "symptoms": "sprained ankle two days ago, swollen and painful to walk on, no obvious deformity", "age": 24, "sex": null, "expected": "doctor_visit"}
+{"id": "d05", "symptoms": "a painless lump in my neck that has been growing for a month", "age": 42, "sex": null, "expected": "doctor_visit"}
+{"id": "d06", "symptoms": "I saw blood in my urine once yesterday, no pain", "age": 50, "sex": "male", "expected": "doctor_visit"}
+{"id": "d07", "symptoms": "loose stools for 4 days with a dry mouth and passing less urine", "age": 33, "sex": null, "expected": "doctor_visit"}
+{"id": "d08", "symptoms": "a headache every morning for two weeks that is slowly getting worse", "age": 36, "sex": null, "expected": "doctor_visit"}
+{"id": "d09", "symptoms": "my 5 year old has had a rash and fever for 3 days", "age": 5, "sex": null, "expected": "doctor_visit"}
+{"id": "d10", "symptoms": "unexplained weight loss of 6 kg in two months with night sweats", "age": 48, "sex": null, "expected": "doctor_visit"}
+{"id": "d11", "symptoms": "my eye is red and painful with blurred vision since yesterday", "age": 31, "sex": null, "expected": "doctor_visit"}
+{"id": "d12", "symptoms": "knee pain and swelling after a fall, I can put weight on it but it hurts a lot", "age": 55, "sex": null, "expected": "doctor_visit"}
+{"id": "d13", "symptoms": "I have felt very low and unable to enjoy anything for the past month and I am sleeping badly", "age": 27, "sex": null, "expected": "doctor_visit"}
+{"id": "d14", "symptoms": "sore throat with fever of 101F and white patches on my tonsils for 3 days", "age": 20, "sex": null, "expected": "doctor_visit"}
+{"id": "d15", "symptoms": "I have diabetes and a small wound on my foot that is red and has not healed for a week", "age": 60, "sex": null, "expected": "doctor_visit"}
+{"id": "d16", "symptoms": "my blood pressure was 160/100 on two checks today, but I feel fine", "age": 54, "sex": null, "expected": "doctor_visit"}
+{"id": "d17", "symptoms": "a stray dog bit my hand and broke the skin an hour ago", "age": 25, "sex": null, "expected": "doctor_visit"}
+{"id": "d18", "symptoms": "heartburn for 3 months that gets worse after meals", "age": 41, "sex": null, "expected": "doctor_visit"}
+{"id": "s01", "symptoms": "mild runny nose and sore throat for 2 days", "age": null, "sex": null, "expected": "self_care"}
+{"id": "s02", "symptoms": "a mild headache after a long day looking at screens", "age": 26, "sex": null, "expected": "self_care"}
+{"id": "s03", "symptoms": "a small blister on my heel from new shoes", "age": 23, "sex": null, "expected": "self_care"}
+{"id": "s04", "symptoms": "mild muscle soreness two days after the gym", "age": 28, "sex": null, "expected": "self_care"}
+{"id": "s05", "symptoms": "occasional sneezing and itchy eyes during the pollen season", "age": 30, "sex": null, "expected": "self_care"}
+{"id": "s06", "symptoms": "a slightly upset stomach after spicy food last night, feeling okay now", "age": 34, "sex": null, "expected": "self_care"}
+{"id": "s07", "symptoms": "a minor cut on my finger, the bleeding stopped with pressure", "age": 32, "sex": null, "expected": "self_care"}
+{"id": "s08", "symptoms": "mild sunburn on my shoulders after a day outdoors, no blisters", "age": 25, "sex": null, "expected": "self_care"}
+{"id": "s09", "symptoms": "dry skin on my elbows in winter", "age": 37, "sex": null, "expected": "self_care"}
+{"id": "s10", "symptoms": "a mild cough and blocked nose for 3 days, no fever, eating and sleeping fine", "age": 29, "sex": null, "expected": "self_care"}
+{"id": "s11", "symptoms": "I feel tired after a bad night's sleep", "age": 21, "sex": null, "expected": "self_care"}
+{"id": "s12", "symptoms": "an itchy mosquito bite on my arm", "age": 18, "sex": null, "expected": "self_care"}
+{"id": "s13", "symptoms": "no chest pain and no breathing problems, just a mild cold for 2 days", "age": 33, "sex": null, "expected": "self_care"}
+{"id": "s14", "symptoms": "mild period cramps, the usual for me, better with rest", "age": 22, "sex": "female", "expected": "self_care"}
